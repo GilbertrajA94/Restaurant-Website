@@ -1,0 +1,24 @@
+/*menu*/
+.nav-links{
+  display: flex;
+  list-style: none;
+  margin: 15px;
+  padding: 10px;
+  gap: 110px;
+}
+.nav-links li{
+  cursor: pointer;
+  font-size: 20px;
+}
+.nav-links li{
+  color: orange;
+}
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px  40px;
+  background-color: #222;
+  color: aliceblue;
+
+}
